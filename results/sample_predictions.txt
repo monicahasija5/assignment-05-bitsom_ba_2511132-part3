@@ -1,0 +1,12 @@
+Text: The support team solved my issue quickly.
+Predicted Sentiment: positive
+
+Text: I am unhappy with the delayed refund.
+Predicted Sentiment: negative
+
+Text: Please help me update my account information.
+Predicted Sentiment: neutral
+
+Text: The service experience was excellent.
+Predicted Sentiment: positive
+
